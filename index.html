@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>WebCalc.sm</title>
+</head>
+<body>
+    <main>
+        <div class="output" style="overflow: hidden;">
+            <p id="val1"></p>
+            <p id="opera"></p>
+            <p id="val2"></p>
+            <p id="finalOpt"></p>
+        </div>
+        <div class="buttons">
+            <button class="tiles" style="background-color: red;" id="a1" onclick="allClear()">AC</button>
+            <button class="tiles" style="background-color: red;" id="a2" onclick="alert('function not available')">+/-</button>
+            <button class="tiles" style="background-color: red;" id="a3" onclick="alert('function not available')">%</button>
+            <button class="tiles" onclick="inptOpera('/')" id="a4" style="background-color: red;">/</button>
+            <button class="tiles" onclick="inpt('7')" id="a5">7</button>
+            <button class="tiles" onclick="inpt('8')" id="a6">8</button>
+            <button class="tiles" onclick="inpt('9')" id="a7">9</button>
+            <button class="tiles" onclick="inptOpera('*')" id="a8" style="background-color: red;">*</button>
+            <button class="tiles" onclick="inpt('4')" id="a9">4</button>
+            <button class="tiles" onclick="inpt('5')" id="a10">5</button>
+            <button class="tiles" onclick="inpt('6')" id="a11">6</button>
+            <button class="tiles" onclick="inptOpera('-')" id="a12" style="background-color: red;">-</button>
+            <button class="tiles" onclick="inpt('1')" id="a13">1</button>
+            <button class="tiles" onclick="inpt('2')" id="a14">2</button>
+            <button class="tiles" onclick="inpt('3')" id="a15">3</button>
+            <button class="tiles" onclick="inptOpera('+')" id="a16" style="background-color: red;">+</button>
+            <button class="tiles" id="a17" onclick="alert('function not available')"><i class="fa-solid fa-clock-rotate-left"></i></button>
+            <button class="tiles" onclick="inpt('0')" id="a18">0</button>
+            <button class="tiles" id="a19" onclick="alert('function not available')">.</button>
+            <button class="tiles" onclick="show()" id="a20" style="background-color: red;">=</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
